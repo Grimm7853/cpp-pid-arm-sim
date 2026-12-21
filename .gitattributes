@@ -1,6 +1,5 @@
 # Force GitHub to treat these files as shell scripts
-myscript linguist-language=Shell
-scripts/deploy linguist-language=Shell
+run_simulation.sh linguist-language=Shell
 
 # Also ensure LF line endings for all bash files
 *.sh text eol=lf
