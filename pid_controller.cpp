@@ -53,7 +53,7 @@ int main() {
     inet_pton(AF_INET, "127.0.0.1", &plant_addr.sin_addr);
 
     // 2. Tune your PID gains here! (Intentionally imperfect starting values)
-    PIDController pid(1.0, 0.2, 0.1, 4.5);
+    PIDController pid(0, 0, 0, 4.6);
     double target_angle_deg = 60.0; // Goal: Hold arm at 60 degrees
 
     std::ofstream log("flight_data.csv");
