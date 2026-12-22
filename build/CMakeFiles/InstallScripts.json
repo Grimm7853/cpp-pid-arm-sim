@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/Grimm/robo/cpp-pid-arm-sim/build/cmake_install.cmake",
+		"/home/Grimm/robo/cpp-pid-arm-sim/build/vendors/SDL/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

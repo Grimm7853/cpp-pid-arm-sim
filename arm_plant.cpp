@@ -57,7 +57,7 @@ int main() {
     std::cout << "[ARM PLANT] Controller connected! Starting physics simulation.\n";
 
     double sim_time = 0.0;
-    while (sim_time <= 10.0) { // Run 10-second test
+    while (true) { // Run 10-second test
         // Non-blocking check for newest voltage command
         if (recvfrom(sockfd, &cmd, sizeof(cmd), MSG_DONTWAIT, (struct sockaddr*)&ctrl_addr, &addr_len) > 0) {
             voltage = std::max(-12.0, std::min(12.0, cmd.voltage)); // Clamp +/- 12V

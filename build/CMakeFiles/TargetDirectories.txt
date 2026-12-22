@@ -1,0 +1,9 @@
+/home/Grimm/robo/cpp-pid-arm-sim/build/CMakeFiles/imgui.dir
+/home/Grimm/robo/cpp-pid-arm-sim/build/CMakeFiles/pid_gui.dir
+/home/Grimm/robo/cpp-pid-arm-sim/build/CMakeFiles/edit_cache.dir
+/home/Grimm/robo/cpp-pid-arm-sim/build/CMakeFiles/rebuild_cache.dir
+/home/Grimm/robo/cpp-pid-arm-sim/build/vendors/SDL/CMakeFiles/SDL3-shared.dir
+/home/Grimm/robo/cpp-pid-arm-sim/build/vendors/SDL/CMakeFiles/SDL3_test.dir
+/home/Grimm/robo/cpp-pid-arm-sim/build/vendors/SDL/CMakeFiles/SDL_uclibc.dir
+/home/Grimm/robo/cpp-pid-arm-sim/build/vendors/SDL/CMakeFiles/edit_cache.dir
+/home/Grimm/robo/cpp-pid-arm-sim/build/vendors/SDL/CMakeFiles/rebuild_cache.dir
