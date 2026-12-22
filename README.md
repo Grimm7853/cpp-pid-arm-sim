@@ -10,6 +10,6 @@ Also allowed me to learn Git, Bash, and UDP Socket control :)
 
 How to update github:
 
-git add .
-git commit -m "describe your changes"
-git push origin main   
+git add . &
+git commit -m "describe your changes" &
+git push origin main &
