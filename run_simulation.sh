@@ -1,9 +1,7 @@
 #!/bin/bash
 
-g++ -o pid_controller pid_controller.cpp
+g++ -o arm_plant arm_plant.cpp &
+cmake --build build
+./build/pid_gui &
 
-./arm_plant &
-./pid_controller &
-
-wait
-python3 plot.py
+#./arm_plant & PLANT_PID=$!; ./build/pid_gui; kill $PLANT_PID 2>/dev/null
